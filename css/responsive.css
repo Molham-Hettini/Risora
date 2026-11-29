@@ -1,0 +1,274 @@
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+    .hero-inner {
+        max-width: 800px;
+    }
+
+    .hero-inner h1 {
+        font-size: var(--text-5xl);
+    }
+
+    .hero-inner p {
+        max-width: 700px;
+    }
+
+    .navigation-bar-container {
+        padding: 20px;
+    }
+
+    .navigation-bar-text {
+        gap: 25px;
+    }
+
+
+}
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+
+    .navigation-bar-container {
+        height: auto;
+        min-height: var(--navbar-height);
+        padding: 16px 20px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .navigation-bar-container img {
+        width: 125px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navigation-menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+        padding: 24px 0 10px;
+    }
+
+    .navigation-menu.is-open {
+        display: flex;
+    }
+
+    .navigation-bar-text {
+        position: static;
+        transform: none;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .navigation-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    #language-toggle {
+        align-self: flex-start;
+    }
+
+    #navigation-bar-cta {
+        text-align: center;
+    }
+
+    /* HERO */
+
+    .hero-container {
+        min-height: 500px;
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .hero-inner h1 {
+        font-size: var(--text-4xl);
+        width: auto;
+    }
+
+    .hero-inner p {
+        font-size: var(--text-lg);
+        width: auto;
+    }
+
+    .hero-ctas {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-ctas a {
+        text-align: center;
+    }
+
+    /* ABOUT */
+
+    .about-container {
+        padding: 60px 20px;
+    }
+
+    .about-inner h2 {
+        font-size: var(--text-3xl);
+    }
+
+    .about-inner p {
+        font-size: var(--text-lg);
+    }
+
+    .about-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .about-card {
+        padding: 16px;
+    }
+
+    .icon-title h3 {
+        font-size: var(--text-xl);
+    }
+
+    .about-card p {
+        font-size: var(--text-base);
+    }
+
+    /* SERVICES */
+
+    .services-container {
+        padding: 60px 20px;
+    }
+
+    .services-inner h2 {
+        font-size: var(--text-3xl);
+    }
+
+    .services-inner>p {
+        font-size: var(--text-lg);
+    }
+
+    .services-cards-grid {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .service-card:last-child {
+        grid-column: auto;
+    }
+
+    /* FUTURE */
+
+    .future-container {
+        padding: 60px 20px;
+    }
+
+    .future-inner h2 {
+        font-size: var(--text-3xl);
+    }
+
+    .future-card {
+        padding: 25px;
+    }
+
+    .future-pillars {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .hero-container {
+        padding: 45px 16px;
+    }
+
+    .hero-inner h1 {
+        font-size: var(--text-3xl);
+    }
+
+    .hero-inner p {
+        font-size: var(--text-base);
+    }
+
+    .navigation-bar-text {
+        gap: 14px;
+        font-size: var(--text-sm);
+    }
+
+    .about-container {
+        padding: 45px 16px;
+    }
+
+    .about-inner h2 {
+        font-size: var(--text-2xl);
+    }
+
+    .about-inner p {
+        font-size: var(--text-base);
+    }
+
+    .about-cards-container h2 {
+        font-size: var(--text-xl);
+    }
+
+    .about-card {
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .feature-icon i {
+        font-size: 30px;
+    }
+
+    .icon-title h3 {
+        font-size: var(--text-lg);
+    }
+
+    .about-card p {
+        font-size: var(--text-sm);
+    }
+
+    .services-container {
+        padding: 45px 16px;
+    }
+
+    .services-inner h2 {
+        font-size: var(--text-2xl);
+    }
+
+    .services-inner>p {
+        font-size: var(--text-base);
+    }
+
+    .services-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .service-card {
+        width: 100%;
+        min-height: 380px;
+        padding: 20px;
+        max-width: 400px;
+    }
+
+    .service-card img {
+        width: 100%;
+        max-width: 220px;
+    }
+}
