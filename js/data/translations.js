@@ -74,33 +74,55 @@ export const translations = {
       pillar3Title: "نموذج مرن ومستدام",
       pillar3Description:
         "حلول سحابية قابلة للتوسع تواكب نمو الأفراد والشركات في منطقتنا.",
-    },why: {
+    },
+    why: {
+      heading: "دقة في البناء... وراحة بال لمشروعك",
 
-    heading: "دقة في البناء... وراحة بال لمشروعك",
-
-    description:
+      description:
         "لا نكتفي بأن يعمل النظام اليوم فحسب، بل نبنيه وفق معايير هندسية وبصرية تضمن لك الاستقرار، سهولة التطوير، وتجربة استخدام مريحة على المدى الطويل.",
 
-    pillar1Title: "كود نظيف ومعمارية واضحة (Clean Code & Architecture)",
-    pillar1Description:
+      pillar1Title: "كود نظيف ومعمارية واضحة (Clean Code & Architecture)",
+      pillar1Description:
         "نكتب شيفرة برمجية منظمة ومفصولة المنطق بدقة، مما يسهّل صيانة النظام أو إضافة ميزات جديدة مستقبلاً دون تعقيد أو إعادة بناء من الصفر.",
 
-    pillar2Title: "قواعد بيانات مدروسة وسريعة (Database Integrity)",
-    pillar2Description:
+      pillar2Title: "قواعد بيانات مدروسة وسريعة (Database Integrity)",
+      pillar2Description:
         "نصمّم الجداول والعلاقات والفهارس بعناية منذ البداية لضمان سلامة بياناتك وسرعة الاستعلامات مهما توسّع حجم العمل.",
 
-    pillar3Title: "تجربة بصرية متوازنة وهادئة (Thoughtful UI & Clarity)",
-    pillar3Description:
-        "نلتزم بتناسق الألوان والخطوط ووضوح الواجهات ليكون منتجك عملياً ومريحاً للمستخدم النهائي بعيداً عن التشتيت."
-},contact: {
-    heading: '    عندك مشكلة بدها حل برمجي <span style="color: var(--color-primary);">رايق؟</span>',
-    description: "احكيلنا عن فكرتك أو التحدي التقني اللي عم تواجهه، ورح نساعدك نرسم الطريق الأنسب لتنفيذه.",
-    emailPlaceholder: "اكتب بريدك الإلكتروني لنتواصل معك",
-    messagePlaceholder: "اشرح لنا باختصار فكرتك أو التحدي التقني الذي تواجهه...",
-    submit: "إرسال",
-    direct: "تواصل معنا مباشرة",
-    note: "نرد عليك بهدوء ووضوح بعد مراجعة تفاصيل طلبك."
-},
+      pillar3Title: "تجربة بصرية متوازنة وهادئة (Thoughtful UI & Clarity)",
+      pillar3Description:
+        "نلتزم بتناسق الألوان والخطوط ووضوح الواجهات ليكون منتجك عملياً ومريحاً للمستخدم النهائي بعيداً عن التشتيت.",
+    },
+    contact: {
+      heading:
+        '    عندك مشكلة بدها حل برمجي <span style="color: var(--color-primary);">رايق؟</span>',
+      description:
+        "احكيلنا عن فكرتك أو التحدي التقني اللي عم تواجهه، ورح نساعدك نرسم الطريق الأنسب لتنفيذه.",
+      emailPlaceholder: "اكتب بريدك الإلكتروني لنتواصل معك",
+      messagePlaceholder:
+        "اشرح لنا باختصار فكرتك أو التحدي التقني الذي تواجهه...",
+      submit: "إرسال",
+      direct: "تواصل معنا مباشرة",
+      note: "نرد عليك بهدوء ووضوح بعد مراجعة تفاصيل طلبك.",
+    },
+    footer: {
+      tagline:
+        'نبني <span style="color: var(--color-primary);">برواق</span>، ونرتقي بالأنظمة',
+      description:
+        "فريق برمجي متخصص في تصميم وهيكلة قواعد البيانات، مراجعة الأكواد، وتطوير واجهات البرمجة والأنظمة، مع رؤية مستقبلية لبناء منتجات سحابية (SaaS) تخدم مجتمعنا المحلي بعد دراسة متأنية",
+      group1Title: "الخدمات والمنتجات",
+      group1Link1: "هيكلة قواعد البيانات",
+      group1Link2: "مراجعة الكود والتدقيق",
+      group1Link3: "تطوير وربط APIs",
+      group1Link4: "منتجات SaaS قيد الدراسة",
+      group2Title:
+        'استكشف <span class="color: var(--color-primary);">Risora</span>',
+      group2Link1: "من نحن وفلسفتنا",
+      group2Link2: "لماذا Risora",
+      group2Link3: "ابدأ مشروعك",
+      group2Link4: "تواصل معنا مباشرة",
+      copyright: "حقوق النشر © 2026 فريق Risora البرمجي. جميع الحقوق محفوظة",
+    },
   },
 
   en: {
@@ -174,32 +196,54 @@ export const translations = {
       pillar3Title: "Flexible & Scalable",
       pillar3Description:
         "Cloud solutions built to grow alongside local businesses and individuals.",
-    },why: {
+    },
+    why: {
+      heading: "Precision in Execution... Peace of Mind for Your Business",
 
-    heading: "Precision in Execution... Peace of Mind for Your Business",
-
-    description:
+      description:
         "We don't just make sure your system works today—we engineer it with clean standards and visual clarity to ensure stability, easy scaling, and a calm user experience over time.",
 
-    pillar1Title: "Clean Code & Clear Architecture",
-    pillar1Description:
+      pillar1Title: "Clean Code & Clear Architecture",
+      pillar1Description:
         "We write structured, modular, and maintainable code that makes future updates and scaling smooth without painful rewrites.",
 
-    pillar2Title: "Engineered Database Performance",
-    pillar2Description:
+      pillar2Title: "Engineered Database Performance",
+      pillar2Description:
         "We design schemas, relationships, and indexes carefully from day one to keep your data safe and queries fast as your business grows.",
 
-    pillar3Title: "Balanced & Calm Visual Clarity",
-    pillar3Description:
-        "We apply disciplined typography, color harmony, and intuitive layouts so your product feels effortless and reliable for end users."
-},contact: {
-   heading: 'Got a Challenge That Needs a <span style="color: var(--color-primary);">Calm</span>, Smart Solution?',
-    description: "Tell us about your idea or the technical bottleneck you're facing, and we'll help map out the clearest path forward.",
-    emailPlaceholder: "Enter your email so we can reach out",
-    messagePlaceholder: "Briefly describe your idea or the technical challenge you're facing...",
-    submit: "Send",
-    direct: "Contact Us Directly",
-    note: "Clear, thoughtful follow-up once we review your details."
-},
+      pillar3Title: "Balanced & Calm Visual Clarity",
+      pillar3Description:
+        "We apply disciplined typography, color harmony, and intuitive layouts so your product feels effortless and reliable for end users.",
+    },
+    contact: {
+      heading:
+        'Got a Challenge That Needs a <span style="color: var(--color-primary);">Calm</span>, Smart Solution?',
+      description:
+        "Tell us about your idea or the technical bottleneck you're facing, and we'll help map out the clearest path forward.",
+      emailPlaceholder: "Enter your email so we can reach out",
+      messagePlaceholder:
+        "Briefly describe your idea or the technical challenge you're facing...",
+      submit: "Send",
+      direct: "Contact Us Directly",
+      note: "Clear, thoughtful follow-up once we review your details.",
+    },
+    footer: {
+      tagline:
+        'Built with <span style="color: var(--color-primary);">Calm</span>. Engineered to Rise.',
+      description:
+        "A software engineering team focused on database architecture, code audits, and APIs, with a future vision to build local cloud products (SaaS) shaped by careful market research.",
+      group1Title: "Services & Products",
+      group1Link1: "Database Architecture",
+      group1Link2: "Code Review & Audit",
+      group1Link3: "API Development & Integration",
+      group1Link4: "SaaS Products in Research",
+      group2Title:
+        'Explore <span class="color: var(--color-primary);">Risora</span>',
+      group2Link1: "About Us & Philosophy",
+      group2Link2: "Why Risora",
+      group2Link3: "Start a project",
+      group2Link4: "Contact Us Directly",
+      copyright: "Copyright © 2026 Risora. All Rights Reserved",
+    },
   },
 };
