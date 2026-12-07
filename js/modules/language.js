@@ -15,6 +15,7 @@ export function initLanguage() {
         document.documentElement.dir =
             language === "ar" ? "rtl" : "ltr";
 
+        // Translate text content
         document.querySelectorAll("[data-i18n]").forEach(element => {
 
             const key = element.dataset.i18n;
@@ -26,6 +27,22 @@ export function initLanguage() {
 
             if (value !== undefined) {
                 element.textContent = value;
+            }
+
+        });
+
+        // Translate input placeholders
+        document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+
+            const key = element.getAttribute("data-i18n-placeholder");
+
+            const translation = key.split(".").reduce(
+                (object, part) => object?.[part],
+                translations[language]
+            );
+
+            if (translation !== undefined) {
+                element.placeholder = translation;
             }
 
         });

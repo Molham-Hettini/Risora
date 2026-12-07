@@ -24,6 +24,22 @@
         gap: 25px;
     }
 
+    .services-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+    }
+
+    .service-card {
+        max-width: 450px;
+    }
+
+    .why-pillars {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+
 
 }
 
@@ -185,6 +201,50 @@
         grid-template-columns: 1fr;
     }
 
+    /* WHY RISORA */
+
+    .why-container {
+        padding: 60px 20px;
+    }
+
+    .why-inner h2 {
+        font-size: var(--text-3xl);
+    }
+
+    .why-card {
+        padding: 25px;
+    }
+
+    .why-pillars {
+        grid-template-columns: 1fr;
+    }
+
+    /* CONTACT */
+    .contact-container {
+        padding: 60px 20px;
+    }
+
+    .contact-inner {
+        padding: 35px 25px;
+    }
+
+    .contact-inner h2 {
+        font-size: var(--text-3xl);
+    }
+
+    .contact-description {
+        font-size: var(--text-base);
+    }
+
+    .contact-actions {
+        flex-direction: column;
+    }
+
+    .talk-with-us,
+    .contact-us-directly {
+        width: 100%;
+    }
+
 }
 
 /* =========================
@@ -271,4 +331,16 @@
         width: 100%;
         max-width: 220px;
     }
+
+    .contact-container {
+    padding: 45px 16px;
+}
+
+.contact-inner {
+    padding: 28px 18px;
+}
+
+.contact-inner h2 {
+    font-size: var(--text-2xl);
+}
 }

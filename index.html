@@ -168,9 +168,77 @@
 
                 <p data-i18n="future.description"></p>
 
-                <div class="future-pillars" id="future-pillars"></div>
+                <div class="future-pillars" id="future-pillars">
+
+                </div>
 
             </div>
+
+        </div>
+    </section>
+
+    <!-- WHY RISORA -->
+
+    <section class="why-container" id="why-risora">
+        <div class="why-inner">
+
+
+            <h2 data-i18n="why.heading" class="reveal"></h2>
+
+            <div class="why-card reveal">
+
+                <p data-i18n="why.description"></p>
+
+                <div class="why-pillars" id="why-pillars"></div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+
+    <!-- CONTACT CTA -->
+    <section class="contact-container" id="start-project">
+        <div class="contact-inner reveal">
+
+            <h2 data-i18n="contact.heading">
+                عندك مشكلة بدها حل برمجي رايق؟
+            </h2>
+
+            <p class="contact-description" data-i18n="contact.description">
+                احكيلنا عن فكرتك أو التحدي التقني اللي عم تواجهه، ورح نساعدك نرسم الطريق الأنسب لتنفيذه.
+            </p>
+
+            <form class="contact-form" id="contact-form">
+
+                <div class="contact-field">
+                    <input type="email" id="contact-email" name="email" autocomplete="email"
+                        placeholder="اكتب بريدك الإلكتروني لنتواصل معك" data-i18n-placeholder="contact.emailPlaceholder"
+                        required>
+                </div>
+
+                <div class="contact-field">
+                    <textarea id="contact-message" name="message" rows="5"
+                        placeholder="اشرح لنا باختصار فكرتك أو التحدي التقني الذي تواجهه..."
+                        data-i18n-placeholder="contact.messagePlaceholder" required></textarea>
+                </div>
+
+                <div class="contact-actions">
+                    <button type="submit" class="talk-with-us" data-i18n="contact.submit">
+                        احكي معنا
+                    </button>
+
+                    <button type="button" class="contact-us-directly" data-i18n="contact.direct">
+                        تواصل معنا مباشرة
+                    </button>
+                </div>
+
+            </form>
+
+            <span class="contact-note" data-i18n="contact.note">
+                نرد عليك بهدوء ووضوح بعد مراجعة تفاصيل طلبك.
+            </span>
 
         </div>
     </section>
@@ -292,13 +360,48 @@
         const futurePillarsContainer = document.getElementById("future-pillars");
 
         futurePillarsContainer.innerHTML = futurePillars.map(pillar => `
-    <div class="future-pillar">
+    <div class="future-pillar reveal">
         <i class="${pillar.icon}"></i>
+        <div>
         <h3 data-i18n="${pillar.titleKey}"></h3>
         <p data-i18n="${pillar.descriptionKey}"></p>
+        </div>
     </div>
 `).join("");
+
+        const whyPillars = [
+            {
+                titleKey: "why.pillar1Title",
+                descriptionKey: "why.pillar1Description",
+                icon: "fa-solid fa-code"
+            },
+            {
+                titleKey: "why.pillar2Title",
+                descriptionKey: "why.pillar2Description",
+                icon: "fa-solid fa-database"
+            },
+            {
+                titleKey: "why.pillar3Title",
+                descriptionKey: "why.pillar3Description",
+                icon: "fa-solid fa-eye"
+            }
+        ];
+
+        const whyPillarsContainer = document.getElementById("why-pillars");
+
+        whyPillarsContainer.innerHTML = whyPillars.map(pillar => `
+    <div class="why-pillar reveal">
+        <i class="${pillar.icon}"></i>
+        <div>
+            <h3 data-i18n="${pillar.titleKey}"></h3>
+            <p data-i18n="${pillar.descriptionKey}"></p>
+        </div>
+    </div>
+`).join("");
+
     </script>
+
+
 
     <script type="module" src="./js/main.js"></script>
 
