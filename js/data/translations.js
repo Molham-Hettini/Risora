@@ -93,11 +93,11 @@ export const translations = {
     pillar3Description:
         "نلتزم بتناسق الألوان والخطوط ووضوح الواجهات ليكون منتجك عملياً ومريحاً للمستخدم النهائي بعيداً عن التشتيت."
 },contact: {
-    heading: "عندك مشكلة بدها حل برمجي رايق؟",
+    heading: '    عندك مشكلة بدها حل برمجي <span style="color: var(--color-primary);">رايق؟</span>',
     description: "احكيلنا عن فكرتك أو التحدي التقني اللي عم تواجهه، ورح نساعدك نرسم الطريق الأنسب لتنفيذه.",
     emailPlaceholder: "اكتب بريدك الإلكتروني لنتواصل معك",
     messagePlaceholder: "اشرح لنا باختصار فكرتك أو التحدي التقني الذي تواجهه...",
-    submit: "احكي معنا",
+    submit: "إرسال",
     direct: "تواصل معنا مباشرة",
     note: "نرد عليك بهدوء ووضوح بعد مراجعة تفاصيل طلبك."
 },
@@ -193,11 +193,11 @@ export const translations = {
     pillar3Description:
         "We apply disciplined typography, color harmony, and intuitive layouts so your product feels effortless and reliable for end users."
 },contact: {
-    heading: "Got a Challenge That Needs a Calm, Smart Solution?",
+   heading: 'Got a Challenge That Needs a <span style="color: var(--color-primary);">Calm</span>, Smart Solution?',
     description: "Tell us about your idea or the technical bottleneck you're facing, and we'll help map out the clearest path forward.",
     emailPlaceholder: "Enter your email so we can reach out",
     messagePlaceholder: "Briefly describe your idea or the technical challenge you're facing...",
-    submit: "Start the Conversation",
+    submit: "Send",
     direct: "Contact Us Directly",
     note: "Clear, thoughtful follow-up once we review your details."
 },

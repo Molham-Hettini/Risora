@@ -301,8 +301,13 @@ html[lang="ar"] body {
     padding: 15px;
     display: flex;
     gap: 10px;
+    border: 1px solid var(--color-bg);
+    transition: border-color .1s ease !important;
 }
 
+.about-card:hover {
+    border-color: var(--color-primary);
+}
 
 .feature-icon i {
     font-size: 36px;
@@ -569,6 +574,10 @@ html[lang="ar"] body {
     border-radius: var(--radius-xl);
     text-align: center;
     border: 1px solid var(--color-primary);
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.22),
+        0 0 75px rgba(56, 189, 248, 0.15),
+        0 0 120px rgba(56, 189, 248, 0.08);
+    transition: box-shadow 0.3s ease;
 }
 
 .contact-inner h2 {
@@ -649,8 +658,8 @@ html[lang="ar"] body {
     font-weight: var(--font-semibold);
     cursor: pointer;
     transition: background var(--transition-fast),
-                border-color var(--transition-fast),
-                color var(--transition-fast),
+        border-color var(--transition-fast),
+        color var(--transition-fast);
 }
 
 .talk-with-us {

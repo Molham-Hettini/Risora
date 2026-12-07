@@ -26,7 +26,7 @@ export function initLanguage() {
             );
 
             if (value !== undefined) {
-                element.textContent = value;
+                element.innerHTML = value;
             }
 
         });
