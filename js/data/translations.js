@@ -115,8 +115,7 @@ export const translations = {
       group1Link2: "مراجعة الكود والتدقيق",
       group1Link3: "تطوير وربط APIs",
       group1Link4: "منتجات SaaS قيد الدراسة",
-      group2Title:
-        'استكشف <span class="color: var(--color-primary);">Risora</span>',
+      group2Title: "استكشف Risora",
       group2Link1: "من نحن وفلسفتنا",
       group2Link2: "لماذا Risora",
       group2Link3: "ابدأ مشروعك",
@@ -237,8 +236,7 @@ export const translations = {
       group1Link2: "Code Review & Audit",
       group1Link3: "API Development & Integration",
       group1Link4: "SaaS Products in Research",
-      group2Title:
-        'Explore <span class="color: var(--color-primary);">Risora</span>',
+      group2Title: "Explore Risora",
       group2Link1: "About Us & Philosophy",
       group2Link2: "Why Risora",
       group2Link3: "Start a project",

@@ -1,399 +1,331 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
-      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Readex+Pro:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <link rel="stylesheet" href="./css/style.css" />
-    <link rel="stylesheet" href="./css/responsive.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Readex+Pro:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 
-    <title>Risora</title>
-  </head>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
 
-  <body>
-    <nav class="navigation-bar-container">
-      <a href="#" class="logo">
-        <img src="./assets/images/risora-logo.png" alt="Risora" />
-      </a>
+  <title>Risora</title>
+</head>
 
-      <button
-        class="menu-toggle"
-        id="menu-toggle"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="navigation-menu"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+<body>
+  <nav class="navigation-bar-container">
+    <a href="#" class="logo">
+      <img src="./assets/images/risora-logo.png" alt="Risora" />
+    </a>
 
-      <div class="navigation-menu" id="navigation-menu">
-        <ul class="navigation-bar-text">
-          <li>
-            <a href="#about-title" data-i18n="nav.about">من نحن</a>
-          </li>
-
-          <li>
-            <a href="#services-title" data-i18n="nav.services">خدماتنا</a>
-          </li>
-
-          <li>
-            <a href="#why-risora-title" data-i18n="nav.why">لماذا Risora</a>
-          </li>
-        </ul>
-
-        <div class="navigation-actions">
-          <button id="language-toggle">EN</button>
-
-          <a
-            id="navigation-bar-cta"
-            href="#start-project-title"
-            data-i18n="nav.startProject"
-          >
-            ابدأ مشروعك
-          </a>
-        </div>
-      </div>
-    </nav>
-
-    <!--Hero-->
-
-    <section class="hero-container">
-      <div class="hero-inner">
-        <h1 data-i18n="hero.heading">هندسة برمجية تُدار برواق</h1>
-
-        <p data-i18n="hero.subheading">
-          من تطوير الأنظمة المخصصة والمنتجات الرقمية، وحتى إعادة هيكلة قواعد
-          البيانات ومراجعة الأكواد؛ شريكك التقني الموثوق للارتقاء بالأعمال
-        </p>
-
-        <div class="hero-ctas">
-          <a
-            href="#start-project-title"
-            id="hero-primary-cta"
-            data-i18n="hero.primaryCta"
-          >
-            ابدأ مشروعك
-          </a>
-
-          <a
-            href="#services-title"
-            id="hero-secondary-cta"
-            data-i18n="hero.secondaryCta"
-          >
-            استكشف خدماتنا
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-
-    <section id="about" class="about-container">
-      <div class="about-inner">
-        <h2 class="reveal" data-i18n="about.heading" id="about-title">
-          نحوّل التعقيد التقني إلى بساطة مريحة
-        </h2>
-
-        <p class="reveal" data-i18n="about.subheading">
-          نعمل على تمكين الشركات والأفراد من الارتقاء بأعمالهم تقنياً عبر مواقع
-          وتطبيقات مصممة بعناية، المساهمة في تطوير مجتمعنا المحلي عبر منتجات
-          برمجية ذكية (SaaS)، ومساندة المبرمجين والفرق التقنية في تحسين كفاءة
-          أنظمتهم وقواعد بياناتهم لنُبسط التعقيد ونوفر الوقت
-        </p>
-
-        <div class="about-cards-container reveal">
-          <h2 data-i18n="about.valuesTitle">قيمنا الأساسية</h2>
-
-          <div class="about-cards-grid" id="about-cards-grid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-
-    <section class="services-container" id="services">
-      <div class="services-inner">
-        <h2 data-i18n="services.heading" class="reveal" id="services-title">
-          خدماتنا التقنية
-        </h2>
-
-        <p data-i18n="services.subheading" class="reveal">
-          نقدم خدمات هندسية وتقنية تساعدك على بناء أنظمة أقوى، وتحسين أداء
-          مشاريعك، وربط حلولك الرقمية بكفاءة ووضوح
-        </p>
-
-        <div class="services-cards-container">
-          <div class="services-cards-grid" id="services-cards-grid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!--Future SaaS proeucts-->
-
-    <section class="future-container" id="future">
-      <div class="future-inner">
-        <h2 data-i18n="future.heading" class="reveal" id="future-title">
-          أكثر من مجرد خدمات؛ نبني منتجات تخدم مجتمعنا
-        </h2>
-
-        <div class="future-card reveal">
-          <p data-i18n="future.description"></p>
-
-          <div class="future-pillars" id="future-pillars"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHY RISORA -->
-
-    <section class="why-container" id="why-risora">
-      <div class="why-inner">
-        <h2 data-i18n="why.heading" class="reveal" id="why-risora-title"></h2>
-
-        <div class="why-card reveal">
-          <p data-i18n="why.description"></p>
-
-          <div class="why-pillars" id="why-pillars"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-
-    <!-- CONTACT CTA -->
-    <section class="contact-container" id="start-project">
-      <div class="contact-inner reveal">
-        <h2 data-i18n="contact.heading" id="start-project-title">
-          عندك مشكلة بدها حل برمجي
-          <span style="color: var(--color-primary)">رايق؟</span>
-        </h2>
-        <p class="contact-description" data-i18n="contact.description">
-          احكيلنا عن فكرتك أو التحدي التقني اللي عم تواجهه، ورح نساعدك نرسم
-          الطريق الأنسب لتنفيذه.
-        </p>
-
-        <form class="contact-form" id="contact-form">
-          <div class="contact-field">
-            <input
-              type="email"
-              id="contact-email"
-              name="email"
-              autocomplete="email"
-              placeholder="اكتب بريدك الإلكتروني لنتواصل معك"
-              data-i18n-placeholder="contact.emailPlaceholder"
-              required
-            />
-          </div>
-
-          <div class="contact-field">
-            <textarea
-              id="contact-message"
-              name="message"
-              rows="5"
-              placeholder="اشرح لنا باختصار فكرتك أو التحدي التقني الذي تواجهه..."
-              data-i18n-placeholder="contact.messagePlaceholder"
-              required
-            ></textarea>
-          </div>
-
-          <div class="contact-actions">
-            <button
-              type="submit"
-              class="talk-with-us"
-              data-i18n="contact.submit"
-            >
-              إرسال
-            </button>
-
-            <button
-              title=""
-              type="button"
-              class="contact-us-directly"
-              data-i18n="contact.direct"
-            >
-              تواصل معنا مباشرة
-            </button>
-          </div>
-        </form>
-
-        <span class="contact-note" data-i18n="contact.note">
-          نرد عليك بهدوء ووضوح بعد مراجعة تفاصيل طلبك.
-        </span>
-      </div>
-    </section>
-
-    <!-- شغل قباني باني باني -->
-    <hr />
-    <footer class="footer" id="footer">
-      <div class="footer-container">
-        <div class="footer-top">
-          <!-- العمود الأول: الهوية والنبذة والروابط الاجتماعية -->
-          <div class="footer-brand">
-            <a href="#" class="footer-logo">
-              <!-- ضع شعار Risora هنا -->
-            </a>
-
-            <p class="footer-tagline" data-i18n="footer.tagline">
-              نبني برواق، ونرتقي بالأنظمة
-            </p>
-
-            <p class="footer-desc" data-i18n="footer.description">
-              فريق برمجي متخصص في تصميم وهيكلة قواعد البيانات، مراجعة الأكواد،
-              وتطوير واجهات البرمجة والأنظمة، مع رؤية مستقبلية لبناء منتجات
-              سحابية (SaaS) تخدم مجتمعنا المحلي بعد دراسة متأنية
-            </p>
-          </div>
-
-          <!-- قسم القوائم المقسم عبر column-count -->
-          <div class="footer-columns">
-            <div class="footer-group">
-              <h3 class="footer-heading" data-i18n="footer.group1Title">
-                الخدمات والمنتجات
-              </h3>
-              <ul class="footer-list">
-                <li>
-                  <a
-                    href="#services-title"
-                    class="footer-link"
-                    data-i18n="footer.group1Link1"
-                    >هيكلة قواعد البيانات</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="#services-title"
-                    class="footer-link"
-                    data-i18n="footer.group1Link2"
-                    >مراجعة الكود والتدقيق</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="#services-title"
-                    class="footer-link"
-                    data-i18n="footer.group1Link3"
-                    >تطوير وربط APIs</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="#future-title"
-                    class="footer-link"
-                    data-i18n="footer.group1Link4"
-                    >منتجات SaaS قيد الدراسة</a
-                  >
-                </li>
-              </ul>
-            </div>
-
-            <div class="footer-group">
-              <h3 class="footer-heading" data-i18n="footer.group2Title">
-                استكشف Risora
-              </h3>
-              <ul class="footer-list">
-                <li>
-                  <a
-                    href="#about-title"
-                    class="footer-link"
-                    data-i18n="footer.group2Link1"
-                    >من نحن وفلسفتنا</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="#why-risora-title"
-                    class="footer-link"
-                    data-i18n="footer.group2Link2"
-                    >لماذا Risora</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="#start-project-title"
-                    class="footer-link"
-                    data-i18n="footer.group2Link3"
-                    >ابدأ مشروعك</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="#start-project-title"
-                    class="footer-link"
-                    data-i18n="footer.group2Link4"
-                    >تواصل معنا مباشرة</a
-                  >
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- السطر السفلي لحقوق الملكية -->
-        <div class="footer-bottom">
-          <p class="footer-copyright" data-i18n="footer.copyright">
-            حقوق النشر © 2026 فريق Risora البرمجي. جميع الحقوق محفوظة
-          </p>
-        </div>
-      </div>
-    </footer>
-
-    <!-- BACK TO TOP -->
-
-    <button id="back-to-top" aria-label="Back to top">
-      <i class="fa-solid fa-arrow-up"></i>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false"
+      aria-controls="navigation-menu">
+      <span></span>
+      <span></span>
+      <span></span>
     </button>
 
-    <!-- SCRIPTS -->
+    <div class="navigation-menu" id="navigation-menu">
+      <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close navigation menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <ul class="navigation-bar-text">
+        <li>
+          <a href="#about-title" data-i18n="nav.about">من نحن</a>
+        </li>
 
-    <script>
-      const features = [
-        {
-          icon: "fa-solid fa-award",
-          titleKey: "about.featureheading1",
-          descriptionKey: "about.featuredescription1",
-        },
-        {
-          icon: "fa-solid fa-bullseye",
-          titleKey: "about.featureheading2",
-          descriptionKey: "about.featuredescription2",
-        },
-        {
-          icon: "fa-solid fa-arrow-trend-up",
-          titleKey: "about.featureheading3",
-          descriptionKey: "about.featuredescription3",
-        },
-        {
-          icon: "fa-solid fa-handshake",
-          titleKey: "about.featureheading4",
-          descriptionKey: "about.featuredescription4",
-        },
-      ];
+        <li>
+          <a href="#services-title" data-i18n="nav.services">خدماتنا</a>
+        </li>
 
-      const cardsContainer = document.getElementById("about-cards-grid");
+        <li>
+          <a href="#why-risora-title" data-i18n="nav.why">لماذا Risora</a>
+        </li>
+      </ul>
 
-      features.forEach((feature) => {
-        const card = document.createElement("div");
-        card.classList.add("about-card", "reveal");
+      <div class="navigation-actions">
+        <button id="language-toggle">EN</button>
 
-        card.innerHTML = `
+        <a id="navigation-bar-cta" href="#start-project-title" data-i18n="nav.startProject">
+          ابدأ مشروعك
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!--Hero-->
+
+  <section class="hero-container">
+    <div class="hero-inner">
+      <h1 data-i18n="hero.heading">هندسة برمجية تُدار برواق</h1>
+
+      <p data-i18n="hero.subheading">
+        من تطوير الأنظمة المخصصة والمنتجات الرقمية، وحتى إعادة هيكلة قواعد
+        البيانات ومراجعة الأكواد؛ شريكك التقني الموثوق للارتقاء بالأعمال
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#start-project-title" id="hero-primary-cta" data-i18n="hero.primaryCta">
+          ابدأ مشروعك
+        </a>
+
+        <a href="#services-title" id="hero-secondary-cta" data-i18n="hero.secondaryCta">
+          استكشف خدماتنا
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="about-container">
+    <div class="about-inner">
+      <h2 class="reveal" data-i18n="about.heading" id="about-title">
+        نحوّل التعقيد التقني إلى بساطة مريحة
+      </h2>
+
+      <p class="reveal" data-i18n="about.subheading">
+        نعمل على تمكين الشركات والأفراد من الارتقاء بأعمالهم تقنياً عبر مواقع
+        وتطبيقات مصممة بعناية، المساهمة في تطوير مجتمعنا المحلي عبر منتجات
+        برمجية ذكية (SaaS)، ومساندة المبرمجين والفرق التقنية في تحسين كفاءة
+        أنظمتهم وقواعد بياناتهم لنُبسط التعقيد ونوفر الوقت
+      </p>
+
+      <div class="about-cards-container reveal">
+        <h2 data-i18n="about.valuesTitle">قيمنا الأساسية</h2>
+
+        <div class="about-cards-grid" id="about-cards-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+
+  <section class="services-container" id="services">
+    <div class="services-inner">
+      <h2 data-i18n="services.heading" class="reveal" id="services-title">
+        خدماتنا التقنية
+      </h2>
+
+      <p data-i18n="services.subheading" class="reveal">
+        نقدم خدمات هندسية وتقنية تساعدك على بناء أنظمة أقوى، وتحسين أداء
+        مشاريعك، وربط حلولك الرقمية بكفاءة ووضوح
+      </p>
+
+      <div class="services-cards-container">
+        <div class="services-cards-grid" id="services-cards-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!--Future SaaS proeucts-->
+
+  <section class="future-container" id="future">
+    <div class="future-inner">
+      <h2 data-i18n="future.heading" class="reveal" id="future-title">
+        أكثر من مجرد خدمات؛ نبني منتجات تخدم مجتمعنا
+      </h2>
+
+      <div class="future-card reveal">
+        <p data-i18n="future.description"></p>
+
+        <div class="future-pillars" id="future-pillars"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY RISORA -->
+
+  <section class="why-container" id="why-risora">
+    <div class="why-inner">
+      <h2 data-i18n="why.heading" class="reveal" id="why-risora-title"></h2>
+
+      <div class="why-card reveal">
+        <p data-i18n="why.description"></p>
+
+        <div class="why-pillars" id="why-pillars"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+
+  <!-- CONTACT CTA -->
+  <section class="contact-container" id="start-project">
+    <div class="contact-inner reveal">
+      <h2 data-i18n="contact.heading" id="start-project-title">
+        عندك مشكلة بدها حل برمجي
+        <span style="color: var(--color-primary)">رايق؟</span>
+      </h2>
+      <p class="contact-description" data-i18n="contact.description">
+        احكيلنا عن فكرتك أو التحدي التقني اللي عم تواجهه، ورح نساعدك نرسم
+        الطريق الأنسب لتنفيذه.
+      </p>
+
+      <form class="contact-form" id="contact-form">
+        <div class="contact-field">
+          <input type="email" id="contact-email" name="email" autocomplete="email"
+            placeholder="اكتب بريدك الإلكتروني لنتواصل معك" data-i18n-placeholder="contact.emailPlaceholder" required />
+        </div>
+
+        <div class="contact-field">
+          <textarea id="contact-message" name="message" rows="5"
+            placeholder="اشرح لنا باختصار فكرتك أو التحدي التقني الذي تواجهه..."
+            data-i18n-placeholder="contact.messagePlaceholder" required></textarea>
+        </div>
+
+        <div class="contact-actions">
+          <button type="submit" class="talk-with-us" data-i18n="contact.submit">
+            إرسال
+          </button>
+
+          <button title="" type="button" class="contact-us-directly" data-i18n="contact.direct">
+            تواصل معنا مباشرة
+          </button>
+        </div>
+      </form>
+
+      <span class="contact-note" data-i18n="contact.note">
+        نرد عليك بهدوء ووضوح بعد مراجعة تفاصيل طلبك.
+      </span>
+    </div>
+  </section>
+
+  <!-- شغل قباني باني باني -->
+  <hr />
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <!-- العمود الأول: الهوية والنبذة والروابط الاجتماعية -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <!-- ضع شعار Risora هنا -->
+          </a>
+
+          <p class="footer-tagline" data-i18n="footer.tagline">
+            نبني برواق، ونرتقي بالأنظمة
+          </p>
+
+          <p class="footer-desc" data-i18n="footer.description">
+            فريق برمجي متخصص في تصميم وهيكلة قواعد البيانات، مراجعة الأكواد،
+            وتطوير واجهات البرمجة والأنظمة، مع رؤية مستقبلية لبناء منتجات
+            سحابية (SaaS) تخدم مجتمعنا المحلي بعد دراسة متأنية
+          </p>
+
+          <div class="social-media-links">
+            <a href="" title="Linkedin"> <i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="" title="Instagram"> <i class="fa-brands fa-instagram"></i></a>
+          </div>
+
+
+        </div>
+
+
+
+        <!-- قسم القوائم المقسم عبر column-count -->
+        <div class="footer-columns">
+          <div class="footer-group">
+            <h3 class="footer-heading" data-i18n="footer.group1Title">
+              الخدمات والمنتجات
+            </h3>
+            <ul class="footer-list">
+              <li>
+                <a href="#services-title" class="footer-link" data-i18n="footer.group1Link1">هيكلة قواعد البيانات</a>
+              </li>
+              <li>
+                <a href="#services-title" class="footer-link" data-i18n="footer.group1Link2">مراجعة الكود والتدقيق</a>
+              </li>
+              <li>
+                <a href="#services-title" class="footer-link" data-i18n="footer.group1Link3">تطوير وربط APIs</a>
+              </li>
+              <li>
+                <a href="#future-title" class="footer-link" data-i18n="footer.group1Link4">منتجات SaaS قيد الدراسة</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-group">
+            <h3 class="footer-heading" data-i18n="footer.group2Title">
+              استكشف Risora
+            </h3>
+            <ul class="footer-list">
+              <li>
+                <a href="#about-title" class="footer-link" data-i18n="footer.group2Link1">من نحن وفلسفتنا</a>
+              </li>
+              <li>
+                <a href="#why-risora-title" class="footer-link" data-i18n="footer.group2Link2">لماذا Risora</a>
+              </li>
+              <li>
+                <a href="#start-project-title" class="footer-link" data-i18n="footer.group2Link3">ابدأ مشروعك</a>
+              </li>
+              <li>
+                <a href="#start-project-title" class="footer-link" data-i18n="footer.group2Link4">تواصل معنا مباشرة</a>
+              </li>
+            </ul>
+          </div>
+
+
+        </div>
+      </div>
+
+      <!-- السطر السفلي لحقوق الملكية -->
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copyright">
+          حقوق النشر © 2026 فريق Risora البرمجي. جميع الحقوق محفوظة
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- SCRIPTS -->
+
+  <script>
+    const features = [
+      {
+        icon: "fa-solid fa-award",
+        titleKey: "about.featureheading1",
+        descriptionKey: "about.featuredescription1",
+      },
+      {
+        icon: "fa-solid fa-bullseye",
+        titleKey: "about.featureheading2",
+        descriptionKey: "about.featuredescription2",
+      },
+      {
+        icon: "fa-solid fa-arrow-trend-up",
+        titleKey: "about.featureheading3",
+        descriptionKey: "about.featuredescription3",
+      },
+      {
+        icon: "fa-solid fa-handshake",
+        titleKey: "about.featureheading4",
+        descriptionKey: "about.featuredescription4",
+      },
+    ];
+
+    const cardsContainer = document.getElementById("about-cards-grid");
+
+    features.forEach((feature) => {
+      const card = document.createElement("div");
+      card.classList.add("about-card", "reveal");
+
+      card.innerHTML = `
                 <div class="feature-icon">
                     <i class="${feature.icon}"></i>
                 </div>
@@ -404,71 +336,71 @@
                 </div>
             `;
 
-        cardsContainer.appendChild(card);
-      });
+      cardsContainer.appendChild(card);
+    });
 
-      const services = [
-        {
-          image: "./assets/images/Database Refactoring & Optimization.svg",
-          titleKey: "services.service1Title",
-          descriptionKey: "services.service1Description",
-        },
-        {
-          image: "./assets/images/Database Architecture Design.svg",
-          titleKey: "services.service2Title",
-          descriptionKey: "services.service2Description",
-        },
-        {
-          image: "./assets/images/Code Review & Audit.svg",
-          titleKey: "services.service3Title",
-          descriptionKey: "services.service3Description",
-        },
-        {
-          image: "./assets/images/API Development & Integration.svg",
-          titleKey: "services.service4Title",
-          descriptionKey: "services.service4Description",
-        },
-      ];
+    const services = [
+      {
+        image: "./assets/images/Database Refactoring & Optimization.svg",
+        titleKey: "services.service1Title",
+        descriptionKey: "services.service1Description",
+      },
+      {
+        image: "./assets/images/Database Architecture Design.svg",
+        titleKey: "services.service2Title",
+        descriptionKey: "services.service2Description",
+      },
+      {
+        image: "./assets/images/Code Review & Audit.svg",
+        titleKey: "services.service3Title",
+        descriptionKey: "services.service3Description",
+      },
+      {
+        image: "./assets/images/API Development & Integration.svg",
+        titleKey: "services.service4Title",
+        descriptionKey: "services.service4Description",
+      },
+    ];
 
-      const servicesCards = document.getElementById("services-cards-grid");
+    const servicesCards = document.getElementById("services-cards-grid");
 
-      services.forEach((service) => {
-        const serviceCard = document.createElement("div");
-        serviceCard.classList.add("service-card", "reveal");
+    services.forEach((service) => {
+      const serviceCard = document.createElement("div");
+      serviceCard.classList.add("service-card", "reveal");
 
-        serviceCard.innerHTML = `
+      serviceCard.innerHTML = `
                 <img loading="lazy" src="${service.image}" alt="">
 
                 <h3 data-i18n="${service.titleKey}"></h3>
                 <p data-i18n="${service.descriptionKey}"></p>
             `;
 
-        servicesCards.appendChild(serviceCard);
-      });
+      servicesCards.appendChild(serviceCard);
+    });
 
-      const futurePillars = [
-        {
-          icon: "fa-solid fa-magnifying-glass-chart",
-          titleKey: "future.pillar1Title",
-          descriptionKey: "future.pillar1Description",
-        },
-        {
-          icon: "fa-solid fa-wand-magic-sparkles",
-          titleKey: "future.pillar2Title",
-          descriptionKey: "future.pillar2Description",
-        },
-        {
-          icon: "fa-solid fa-chart-line",
-          titleKey: "future.pillar3Title",
-          descriptionKey: "future.pillar3Description",
-        },
-      ];
+    const futurePillars = [
+      {
+        icon: "fa-solid fa-magnifying-glass-chart",
+        titleKey: "future.pillar1Title",
+        descriptionKey: "future.pillar1Description",
+      },
+      {
+        icon: "fa-solid fa-wand-magic-sparkles",
+        titleKey: "future.pillar2Title",
+        descriptionKey: "future.pillar2Description",
+      },
+      {
+        icon: "fa-solid fa-chart-line",
+        titleKey: "future.pillar3Title",
+        descriptionKey: "future.pillar3Description",
+      },
+    ];
 
-      const futurePillarsContainer = document.getElementById("future-pillars");
+    const futurePillarsContainer = document.getElementById("future-pillars");
 
-      futurePillarsContainer.innerHTML = futurePillars
-        .map(
-          (pillar) => `
+    futurePillarsContainer.innerHTML = futurePillars
+      .map(
+        (pillar) => `
     <div class="future-pillar reveal">
         <i class="${pillar.icon}"></i>
         <div>
@@ -477,32 +409,32 @@
         </div>
     </div>
 `,
-        )
-        .join("");
+      )
+      .join("");
 
-      const whyPillars = [
-        {
-          titleKey: "why.pillar1Title",
-          descriptionKey: "why.pillar1Description",
-          icon: "fa-solid fa-code",
-        },
-        {
-          titleKey: "why.pillar2Title",
-          descriptionKey: "why.pillar2Description",
-          icon: "fa-solid fa-database",
-        },
-        {
-          titleKey: "why.pillar3Title",
-          descriptionKey: "why.pillar3Description",
-          icon: "fa-solid fa-eye",
-        },
-      ];
+    const whyPillars = [
+      {
+        titleKey: "why.pillar1Title",
+        descriptionKey: "why.pillar1Description",
+        icon: "fa-solid fa-code",
+      },
+      {
+        titleKey: "why.pillar2Title",
+        descriptionKey: "why.pillar2Description",
+        icon: "fa-solid fa-database",
+      },
+      {
+        titleKey: "why.pillar3Title",
+        descriptionKey: "why.pillar3Description",
+        icon: "fa-solid fa-eye",
+      },
+    ];
 
-      const whyPillarsContainer = document.getElementById("why-pillars");
+    const whyPillarsContainer = document.getElementById("why-pillars");
 
-      whyPillarsContainer.innerHTML = whyPillars
-        .map(
-          (pillar) => `
+    whyPillarsContainer.innerHTML = whyPillars
+      .map(
+        (pillar) => `
     <div class="why-pillar reveal">
         <i class="${pillar.icon}"></i>
         <div>
@@ -511,10 +443,11 @@
         </div>
     </div>
 `,
-        )
-        .join("");
-    </script>
+      )
+      .join("");
+  </script>
 
-    <script type="module" src="./js/main.js"></script>
-  </body>
+  <script type="module" src="./js/main.js"></script>
+</body>
+
 </html>

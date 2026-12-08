@@ -1,3 +1,4 @@
+
 /* =========================
    TABLET
 ========================= */
@@ -66,33 +67,84 @@
     display: flex;
   }
 
+  /* MOBILE SIDEBAR */
+
   .navigation-menu {
-    display: none;
-    width: 100%;
+    position: fixed;
+    top: 0;
+    inset-inline-start: 0;
+    inset-inline-end: auto;
+
+    width: min(85vw, 360px);
+    height: 100vh;
+    height: 100dvh;
+
+    padding: calc(var(--navbar-height) + 30px) 28px 30px;
+
+    display: flex;
     flex-direction: column;
     align-items: stretch;
-    gap: 24px;
-    padding: 24px 0 10px;
+    justify-content: flex-start;
+    gap: 35px;
+
+    background: var(--color-surface);
+    border: none;
+    box-shadow: none;
+
+    z-index: 101;
+    visibility: hidden;
+
+    transition:
+      transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0s linear 450ms;
   }
 
-  .navigation-menu.is-open {
-    display: flex;
+  /* RTL: sidebar enters from the right */
+  html[dir="rtl"] .navigation-menu {
+    transform: translateX(100%);
   }
 
+  /* LTR: sidebar enters from the left */
+  html[dir="ltr"] .navigation-menu {
+    transform: translateX(-100%);
+  }
+
+  /* Open sidebar */
+  html[dir="rtl"] .navigation-menu.is-open,
+  html[dir="ltr"] .navigation-menu.is-open {
+    transform: translateX(0);
+    visibility: visible;
+
+    transition:
+      transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0s;
+  }
+
+  /* Navigation links */
   .navigation-bar-text {
     position: static;
     transform: none;
+
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    align-items: stretch;
+
     width: 100%;
+    gap: 25px;
   }
 
+  .navigation-bar-text a {
+    display: block;
+    padding: 8px 0;
+    font-size: var(--text-lg);
+  }
+
+  /* Sidebar actions */
   .navigation-actions {
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    gap: 12px;
+    gap: 18px;
   }
 
   #language-toggle {
@@ -101,6 +153,30 @@
 
   #navigation-bar-cta {
     text-align: center;
+  }
+
+  /* Close button */
+  .sidebar-close {
+    display: flex;
+    align-self: flex-end;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    color: var(--color-text-primary);
+    font-size: 22px;
+    cursor: pointer;
+  }
+
+  /* Keep burger above sidebar */
+  .menu-toggle {
+    position: relative;
+    z-index: 102;
   }
 
   /* HERO */
@@ -171,7 +247,7 @@
     font-size: var(--text-3xl);
   }
 
-  .services-inner > p {
+  .services-inner>p {
     font-size: var(--text-lg);
   }
 
@@ -221,6 +297,7 @@
   }
 
   /* CONTACT */
+
   .contact-container {
     padding: 60px 20px;
   }
@@ -247,6 +324,7 @@
   }
 
   /* FOOTER */
+
   .footer {
     padding-top: var(--space-12);
     padding-bottom: var(--space-6);
@@ -331,7 +409,7 @@
     font-size: var(--text-2xl);
   }
 
-  .services-inner > p {
+  .services-inner>p {
     font-size: var(--text-base);
   }
 
@@ -365,6 +443,7 @@
   }
 
   /* FOOTER */
+
   .footer-container {
     padding-inline: var(--space-4);
   }
