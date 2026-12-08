@@ -555,7 +555,6 @@ html[lang="ar"] body {
   margin: 0 auto;
   padding: 55px;
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
   text-align: center;
   border: 1px solid var(--color-primary);
@@ -873,68 +872,53 @@ html[dir="ltr"] #back-to-top {
    SCROLL REVEAL ANIMATIONS
 ========================= */
 
-.reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition:
-    opacity 700ms ease,
-    transform 700ms ease;
+/* Elements are visible by default.
+   They are hidden only when JavaScript enables reveal. */
+
+html.reveal-enabled .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 700ms ease,
+        transform 700ms ease;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+html.reveal-enabled .reveal-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition:
+        opacity 700ms ease,
+        transform 700ms ease;
 }
 
-/* Optional directions */
-
-.reveal-left {
-  opacity: 0;
-  transform: translateX(-30px);
-  transition:
-    opacity 700ms ease,
-    transform 700ms ease;
+html.reveal-enabled .reveal-right {
+    opacity: 0;
+    transform: translateX(30px);
+    transition:
+        opacity 700ms ease,
+        transform 700ms ease;
 }
 
-.reveal-right {
-  opacity: 0;
-  transform: translateX(30px);
-  transition:
-    opacity 700ms ease,
-    transform 700ms ease;
+html.reveal-enabled .reveal.is-visible,
+html.reveal-enabled .reveal-left.is-visible,
+html.reveal-enabled .reveal-right.is-visible {
+    opacity: 1;
+    transform: translate(0);
 }
 
-.reveal-left.is-visible,
-.reveal-right.is-visible {
-  opacity: 1;
-  transform: translateX(0);
-}
-
-.service-card.reveal.is-visible {
-  transform: translateY(0);
-}
-
-.service-card.reveal {
-  transition:
-    opacity 700ms ease,
-    transform 700ms ease,
-    scale 150ms ease,
-    border-color 150ms ease;
-}
-
+/* Service card hover */
 .service-card.reveal.is-visible:hover {
-  scale: 1.05;
-  border-color: var(--color-primary);
+    scale: 1.05;
+    border-color: var(--color-primary);
 }
 
 /* Respect reduced-motion preferences */
-
 @media (prefers-reduced-motion: reduce) {
-  .reveal,
-  .reveal-left,
-  .reveal-right {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
+    html.reveal-enabled .reveal,
+    html.reveal-enabled .reveal-left,
+    html.reveal-enabled .reveal-right {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }

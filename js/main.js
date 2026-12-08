@@ -3,7 +3,7 @@ import { initLanguage } from "./modules/language.js";
 import { initScrollReveal } from "./modules/animations.js";
 
 document.addEventListener("DOMContentLoaded", () => {
+    initScrollReveal();
     initLanguage();
     initNavigation();
-    initScrollReveal();
 });
