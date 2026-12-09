@@ -8,6 +8,9 @@ export function initNavigation() {
     navigationMenu.classList.remove("is-open");
     menuToggle.classList.remove("is-active");
     menuToggle.setAttribute("aria-expanded", "false");
+
+    menuToggle.style.display = "";
+
   }
 
   function toggleMenu() {
@@ -15,6 +18,8 @@ export function initNavigation() {
 
     menuToggle.classList.toggle("is-active", isOpen);
     menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+    menuToggle.style.display = isOpen ? "none" : "flex";
   }
 
   menuToggle.addEventListener("click", toggleMenu);

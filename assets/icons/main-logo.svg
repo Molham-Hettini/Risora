@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 154" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="cyanBright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="75%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    
+    <linearGradient id="cyanVertical" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" />
+      <stop offset="45%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    
+    <linearGradient id="rUpperGrad" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="45%" stop-color="#38BDF8" />
+      <stop offset="85%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+
+    
+    <linearGradient id="rStemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="28%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    
+    <linearGradient id="rDiagGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" />
+      <stop offset="45%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    
+    <filter id="foldShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#020617" flood-opacity="0.72" />
+    </filter>
+  </defs>
+
+  
+  <g id="letter-R1" transform="translate(0, 4)">
+    
+    <path d="M 14,54 L 40,76 L 40,145 L 14,145 Z" fill="url(#rStemGrad)" />
+    
+    <path d="M 0,0 
+             L 116,0 
+             C 150,0 168,18 168,44 
+             C 168,68 151,85 119,87 
+             L 88,59 
+             L 113,59 
+             C 130,59 138,53 138,43 
+             C 138,33 130,27 113,27 
+             L 26,27 Z" fill="url(#rUpperGrad)" filter="url(#foldShadow)" />
+    
+    <path d="M 33,53 
+             L 68,53 
+             C 78,53 87,57 96,65 
+             L 170,145 
+             L 132,145 
+             L 62,71 
+             C 55,64 47,59 38,56 Z" fill="url(#rDiagGrad)" filter="url(#foldShadow)" />
+  </g>
+
+  
+  <g id="letter-I" transform="translate(216, 4)">
+    <rect x="0" y="0" width="27" height="145" fill="url(#cyanVertical)" />
+  </g>
+
+  
+  <g id="letter-S" transform="translate(288, 4)">
+    <path d="M 126,0 
+             L 45,0 
+             C 20,0 5,15 5,39 
+             C 5,63 20,78 45,78 
+             L 88,78 
+             C 98,78 103,83 103,92 
+             C 103,101 98,106 88,106 
+             L 14,106 
+             L 0,133 
+             L 89,133 
+             C 116,133 131,117 131,92 
+             C 131,67 116,52 89,52 
+             L 46,52 
+             C 37,52 32,47 32,39 
+             C 32,31 37,26 46,26 
+             L 112,26 Z" transform="scale(1, 1.09)" fill="url(#cyanVertical)" />
+  </g>
+
+  
+  <g id="letter-O" transform="translate(451, 2)">
+    <path fill-rule="evenodd" d="M 73,0 
+             C 118,0 146,29 146,74.5 
+             C 146,120 118,149 73,149 
+             C 28,149 0,120 0,74.5 
+             C 0,29 28,0 73,0 Z 
+             M 73,27 
+             C 44,27 27,45 27,74.5 
+             C 27,104 44,122 73,122 
+             C 102,122 119,104 119,74.5 
+             C 119,45 102,27 73,27 Z" fill="url(#cyanVertical)" />
+  </g>
+
+  
+  <g id="letter-R2" transform="translate(624, 4)">
+    
+    <path d="M 14,54 L 40,76 L 40,145 L 14,145 Z" fill="url(#rStemGrad)" />
+    
+    <path d="M 0,0 
+             L 116,0 
+             C 150,0 168,18 168,44 
+             C 168,68 151,85 119,87 
+             L 88,59 
+             L 113,59 
+             C 130,59 138,53 138,43 
+             C 138,33 130,27 113,27 
+             L 26,27 Z" fill="url(#rUpperGrad)" filter="url(#foldShadow)" />
+    
+    <path d="M 33,53 
+             L 68,53 
+             C 78,53 87,57 96,65 
+             L 170,145 
+             L 132,145 
+             L 62,71 
+             C 55,64 47,59 38,56 Z" fill="url(#rDiagGrad)" filter="url(#foldShadow)" />
+  </g>
+
+  
+  <g id="letter-A" transform="translate(806, 4)">
+    <path d="M 73,0 
+             L 97,0 
+             L 164,145 
+             L 133,145 
+             L 85,37 
+             L 31,145 
+             L 0,145 Z" fill="url(#cyanBright)" />
+  </g>
+</svg>

@@ -1,4 +1,3 @@
-
 /* =========================
    TABLET
 ========================= */
@@ -15,6 +14,8 @@
   .hero-inner p {
     max-width: 700px;
   }
+
+
 
   .navigation-bar-container {
     padding: 20px;
@@ -49,6 +50,8 @@
 @media (max-width: 768px) {
   /* NAVBAR */
 
+
+
   .navigation-bar-container {
     height: auto;
     min-height: var(--navbar-height);
@@ -56,12 +59,17 @@
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    position: relative;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
   }
 
   .navigation-bar-container img {
     width: 125px;
   }
+
+
 
   .menu-toggle {
     display: flex;
@@ -79,7 +87,7 @@
     height: 100vh;
     height: 100dvh;
 
-    padding: calc(var(--navbar-height) + 30px) 28px 30px;
+    padding: 55px 30px;
 
     display: flex;
     flex-direction: column;
@@ -173,6 +181,16 @@
     cursor: pointer;
   }
 
+  .menu-logo {
+    display: block;
+
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
   /* Keep burger above sidebar */
   .menu-toggle {
     position: relative;
@@ -235,6 +253,20 @@
 
   .about-card p {
     font-size: var(--text-base);
+  }
+
+  .about-container.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  .about-container.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  #about .about-inner {
+    padding-top: 20vh;
   }
 
   /* SERVICES */

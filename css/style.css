@@ -35,7 +35,7 @@ html[lang="ar"] body {
 }
 
 .navigation-bar-container img {
-  width: 150px;
+  width: 170px;
 }
 
 .navigation-bar-text {
@@ -86,6 +86,7 @@ html[lang="ar"] body {
   background: var(--color-primary-hover);
 }
 
+
 /*
 
             humberger button
@@ -130,6 +131,10 @@ html[lang="ar"] body {
     display: none;
 }
 
+.menu-logo{
+  display: none;
+}
+
 .navigation-actions {
   display: flex;
   align-items: center;
@@ -147,6 +152,10 @@ html[lang="ar"] body {
   transform: translateY(-7px) rotate(-45deg);
 }
 
+.menu-top{
+  display: flex;
+  justify-content: space-between;
+}
 
 /* Smooth burger icon transition */
 
@@ -372,7 +381,7 @@ html[lang="ar"] body {
 
 .services-cards-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   justify-content: center;
 }
@@ -742,6 +751,10 @@ hr {
   text-decoration: none;
   color: var(--color-text-primary);
   width: fit-content;
+}
+
+.footer-brand img{
+  width: 170px;
 }
 
 .footer-tagline {

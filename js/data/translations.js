@@ -4,6 +4,7 @@ export const translations = {
       about: "من نحن",
       services: "خدماتنا",
       why: "لماذا Risora",
+      future: "مستقبلنا",
       startProject: "ابدأ مشروعك",
     },
     hero: {
@@ -39,10 +40,9 @@ export const translations = {
       subheading:
         "نقدم خدمات هندسية وتقنية تساعدك على بناء أنظمة أقوى، وتحسين أداء مشاريعك، وربط حلولك الرقمية بكفاءة ووضوح",
       service1Title:
-        " إعادة هيكلة قواعد البيانات وتحسين أدائها/ Database Refactoring & Optimization",
+        "تصميم وتطوير صفحات الهبوط / Landing Page Design & Development",
       service1Description:
-        "نعمل على تحليل قواعد البيانات القائمة وإعادة هيكلتها وتحسين استعلاماتها، لرفع الأداء وتقليل التعقيد وضمان كفاءة أكبر",
-
+        "نصمم ونطور صفحات هبوط عصرية وسريعة، تبرز قيمة مشروعك، وتقدم خدماتك بوضوح، وتحول الزوار إلى عملاء محتملين من خلال تجربة استخدام مدروسة.",
       service2Title:
         "تصميم البنية المعمارية لقواعد البيانات/ Database Architecture Design",
       service2Description:
@@ -52,11 +52,6 @@ export const translations = {
         "مراجعة الأكواد والتدقيق التقني/ Code Review & Technical Audit",
       service3Description:
         "نراجع الأكواد والبنية البرمجية لاكتشاف المشكلات ونقاط الضعف، وتحسين الجودة والأمان وقابلية الصيانة",
-
-      service4Title:
-        "تطوير واجهات API والتكامل/  API Development & Integration",
-      service4Description:
-        "نطور واجهات API ونربط الأنظمة والخدمات المختلفة، لتبادل البيانات بسلاسة وبناء حلول رقمية متكاملة",
     },
     future: {
       heading: "أكثر من مجرد خدمات؛ نبني منتجات تخدم مجتمعنا",
@@ -111,9 +106,9 @@ export const translations = {
       description:
         "فريق برمجي متخصص في تصميم وهيكلة قواعد البيانات، مراجعة الأكواد، وتطوير واجهات البرمجة والأنظمة، مع رؤية مستقبلية لبناء منتجات سحابية (SaaS) تخدم مجتمعنا المحلي بعد دراسة متأنية",
       group1Title: "الخدمات والمنتجات",
-      group1Link1: "هيكلة قواعد البيانات",
+      group1Link1: "تصميم قواعد البيانات",
       group1Link2: "مراجعة الكود والتدقيق",
-      group1Link3: "تطوير وربط APIs",
+      group1Link3: "بناء و تصميم صفحات الهبوط",
       group1Link4: "منتجات SaaS قيد الدراسة",
       group2Title: "استكشف Risora",
       group2Link1: "من نحن وفلسفتنا",
@@ -129,6 +124,7 @@ export const translations = {
       about: "About Us",
       services: "Services",
       why: "Why Risora",
+      future: "Our Future",
       startProject: "Start a project",
     },
     hero: {
@@ -163,9 +159,9 @@ export const translations = {
       heading: "Our Technical Services",
       subheading:
         "We deliver engineering and technology services that help you build stronger systems, improve performance, and connect your digital solutions with clarity and efficiency",
-      service1Title: "Database Refactoring & Optimization",
+      service1Title: "Landing Page Design & Development",
       service1Description:
-        "We analyze, restructure, and optimize existing databases to improve performance, reduce complexity, and increase efficiency.",
+        "We design and develop modern, high-performance landing pages that communicate your value, showcase your offerings, and turn visitors into potential customers through a carefully crafted user experience.",
 
       service2Title: "Database Architecture Design",
       service2Description:
@@ -174,10 +170,6 @@ export const translations = {
       service3Title: "Code Review & Technical Audit",
       service3Description:
         "We review codebases and software architecture to identify issues and weaknesses while improving quality, security, and maintainability.",
-
-      service4Title: "API Development & Integration",
-      service4Description:
-        "We develop APIs and connect different systems and services, enabling seamless data exchange and integrated digital solutions.",
     },
     future: {
       heading: "Beyond Services; Building Products for Our Community",
@@ -232,9 +224,9 @@ export const translations = {
       description:
         "A software engineering team focused on database architecture, code audits, and APIs, with a future vision to build local cloud products (SaaS) shaped by careful market research.",
       group1Title: "Services & Products",
-      group1Link1: "Database Architecture",
+      group1Link1: "Database Architecture Design",
       group1Link2: "Code Review & Audit",
-      group1Link3: "API Development & Integration",
+      group1Link3: "Landing Page Design & Development",
       group1Link4: "SaaS Products in Research",
       group2Title: "Explore Risora",
       group2Link1: "About Us & Philosophy",
